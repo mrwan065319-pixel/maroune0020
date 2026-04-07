@@ -1,0 +1,143 @@
+body {
+  background: #0f172a;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* RING */
+.ring {
+  position: relative;
+  width: 200px;
+  height: 200px;
+}
+
+/* LAYERS */
+.ring i {
+  position: absolute;
+  inset: 0;
+  border: 2px solid #38bdf8;
+  transition: 0.5s;
+}
+
+/* ANIMATION */
+.ring i:nth-child(1) {
+  border-radius: 38% 62% 63% 37% / 41% 44% 56% 59%;
+  animation: animate 6s linear infinite;
+}
+
+.ring i:nth-child(2) {
+  border-radius: 41% 44% 56% 59% / 38% 62% 63% 37%;
+  animation: animate 4s linear infinite;
+}
+
+.ring i:nth-child(3) {
+  border-radius: 50% 50% 60% 40% / 40% 60% 40% 60%;
+  animation: animate2 10s linear infinite;
+}
+
+.ring i:nth-child(4) {
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  animation: animate 8s linear infinite;
+}
+
+/* LOGO */
+.logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 32px;
+  font-family: 'Poppins', sans-serif;
+  z-index: 10;
+}
+
+/* COLORS */
+.logo .first {
+  color: #38bdf8;
+  font-weight: bold;
+}
+
+.logo .second {
+  color: white;
+}
+
+/* HOVER */
+.ring:hover i:nth-child(1) {
+  border: 6px solid #22c55e;
+  filter: drop-shadow(0 0 20px #22c55e);
+}
+
+.ring:hover i:nth-child(2) {
+  border: 6px solid red;
+  filter: drop-shadow(0 0 20px red);
+}
+
+.ring:hover i:nth-child(3) {
+  border: 6px solid yellow;
+  filter: drop-shadow(0 0 20px yellow);
+}
+
+.ring:hover i:nth-child(4) {
+  border: 6px solid cyan;
+  filter: drop-shadow(0 0 20px cyan);
+}
+
+/* ANIMATION KEYFRAMES */
+@keyframes animate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes animate2 {
+  0% { transform: rotate(360deg); }
+  100% { transform: rotate(0deg); }
+}
+/* CONTAINER ديال الأزرار */
+/* CONTAINER ديال الأزرار */
+.buttons {
+  position: absolute;
+  left: 20px;   /* غيرها إذا بغيتي */
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* STYLE ديال الأزرار */
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+/* Sign In */
+.signin {
+  background: #38bdf8;
+  color: white;
+}
+
+.signin:hover {
+  background: #0ea5e9;
+  transform: scale(1.05);
+}
+
+/* Login */
+.login {
+  background: white;
+  color: #0f172a;
+}
+
+.login:hover {
+  background: #e2e8f0;
+  transform: scale(1.05);
+}
